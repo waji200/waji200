@@ -8,6 +8,8 @@
 
 Lovable, Bolt, Cursor and Claude Code get you most of the way. I do the part after that: closing open databases, fixing logins and payments, and getting the app live. Mostly Next.js, Supabase and TypeScript, with Three.js when a page should move.
 
+**[Hire me on Upwork](https://www.upwork.com/freelancers/~01bb8851350d60c242)**
+
 <table>
 <tr>
 <td width="33%"><a href="https://waji200.github.io/tiny-planet/"><img src="pictures/tiny-planet.webp" alt="Small planets called Karachi, Mama, Monday and Luna"></a><br><b><a href="https://github.com/waji200/tiny-planet">tiny-planet</a></b><br>Type your name, get your planet.</td>
