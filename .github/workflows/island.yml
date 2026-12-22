@@ -1,0 +1,18 @@
+name: Island
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "7 */3 * * *" # so that the light follows your day
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: island
+jobs:
+  island:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'island')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: waji200/readme-island@v1

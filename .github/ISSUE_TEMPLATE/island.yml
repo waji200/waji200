@@ -1,0 +1,48 @@
+name: Build on the island
+description: Pick a building and it goes up on the profile page in about a minute.
+title: "island: build"
+body:
+  - type: dropdown
+    attributes:
+      label: Building
+      options:
+        - "House"
+        - "Clock tower"
+        - "Lighthouse"
+        - "Windmill"
+        - "Café"
+        - "Observatory"
+        - "Garden"
+        - "Little forest"
+        - "Camp"
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Colour
+      options:
+        - "Coral"
+        - "Marigold"
+        - "Teal"
+        - "Violet"
+        - "Sky"
+        - "Rose"
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Where
+      options:
+        - "Anywhere"
+        - "By the water"
+        - "On the edge, for the view"
+        - "In the middle"
+        - "Next to someone"
+      default: 0
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Everyone has one building. Build again to swap it for a new one.

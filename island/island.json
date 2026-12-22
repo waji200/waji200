@@ -1,0 +1,41 @@
+{
+  "timezone": "Asia/Karachi",
+  "landmarks": [
+    {
+      "plot": "C6",
+      "building": "lighthouse",
+      "colour": "coral",
+      "name": "why-dynamic",
+      "url": "https://github.com/waji200/why-dynamic"
+    },
+    {
+      "plot": "G5",
+      "building": "tower",
+      "colour": "teal",
+      "name": "moveout",
+      "url": "https://github.com/waji200/moveout"
+    },
+    {
+      "plot": "F1",
+      "building": "observatory",
+      "colour": "violet",
+      "name": "readme-island",
+      "url": "https://github.com/waji200/readme-island"
+    },
+    {
+      "plot": "D2",
+      "building": "cafe",
+      "colour": "marigold",
+      "name": "proposal-doctor",
+      "url": "https://github.com/waji200/proposal-doctor"
+    },
+    {
+      "plot": "B2",
+      "building": "windmill",
+      "colour": "coral",
+      "name": "The mill"
+    }
+  ],
+  "neighbours": [],
+  "total": 0
+}
