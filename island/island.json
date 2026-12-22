@@ -2,42 +2,91 @@
   "timezone": "Asia/Karachi",
   "landmarks": [
     {
-      "plot": "C6",
-      "building": "lighthouse",
-      "colour": "coral",
-      "name": "why-dynamic",
-      "url": "https://github.com/waji200/why-dynamic"
-    },
-    {
-      "plot": "G5",
-      "building": "tower",
-      "colour": "teal",
-      "name": "moveout",
-      "url": "https://github.com/waji200/moveout"
-    },
-    {
       "plot": "F1",
+      "building": "castle",
+      "colour": "sky",
+      "name": "unguarded",
+      "url": "https://github.com/waji200/unguarded"
+    },
+    {
+      "plot": "B5",
       "building": "observatory",
       "colour": "violet",
       "name": "whosees",
       "url": "https://github.com/waji200/whosees"
     },
     {
-      "plot": "D2",
-      "building": "cafe",
-      "colour": "marigold",
-      "name": "proposal-doctor",
-      "url": "https://github.com/waji200/proposal-doctor"
+      "plot": "L8",
+      "building": "lighthouse",
+      "colour": "coral",
+      "name": "camera-stops",
+      "url": "https://github.com/waji200/camera-stops"
     },
     {
-      "plot": "B2",
+      "plot": "I2",
       "building": "windmill",
       "colour": "coral",
+      "name": "why-dynamic",
+      "url": "https://github.com/waji200/why-dynamic"
+    },
+    {
+      "plot": "E8",
+      "building": "tower",
+      "colour": "teal",
+      "name": "cron-when",
+      "url": "https://github.com/waji200/cron-when"
+    },
+    {
+      "plot": "I5",
+      "building": "wheel",
+      "colour": "rose",
+      "name": "tiny-planet",
+      "url": "https://github.com/waji200/tiny-planet"
+    },
+    {
+      "plot": "G5",
+      "building": "office",
+      "colour": "sky",
       "name": "finish-the-app",
       "url": "https://github.com/waji200/finish-the-app"
     },
     {
-      "plot": "H4",
+      "plot": "J11",
+      "building": "rocket",
+      "colour": "coral",
+      "name": "moveout",
+      "url": "https://github.com/waji200/moveout"
+    },
+    {
+      "plot": "B9",
+      "building": "cafe",
+      "colour": "marigold",
+      "name": "cookies-first",
+      "url": "https://github.com/waji200/cookies-first"
+    },
+    {
+      "plot": "E11",
+      "building": "stage",
+      "colour": "violet",
+      "name": "shader-postcards",
+      "url": "https://github.com/waji200/shader-postcards"
+    },
+    {
+      "plot": "H9",
+      "building": "fountain",
+      "colour": "sky",
+      "name": "three-leaks",
+      "url": "https://github.com/waji200/three-leaks"
+    },
+    {
+      "plot": "K4",
+      "building": "chai",
+      "colour": "coral",
+      "name": "proposal-doctor",
+      "url": "https://github.com/waji200/proposal-doctor"
+    },
+    {
+      "plot": "H12",
       "building": "tent",
       "colour": "marigold",
       "name": "readme-island",
@@ -45,5 +94,6 @@
     }
   ],
   "neighbours": [],
-  "total": 0
+  "total": 0,
+  "event": null
 }

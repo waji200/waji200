@@ -15,6 +15,21 @@ body:
         - "Garden"
         - "Little forest"
         - "Camp"
+        - "Castle"
+        - "Ferris wheel"
+        - "Rocket"
+        - "Greenhouse"
+        - "Pagoda"
+        - "Treehouse"
+        - "Barn"
+        - "Chai stall"
+        - "Skyscraper"
+        - "Fountain"
+        - "Merry-go-round"
+        - "Duck pond"
+        - "Radio tower"
+        - "Concert stage"
+        - "Library"
       default: 0
     validations:
       required: true
@@ -37,8 +52,9 @@ body:
       options:
         - "Anywhere"
         - "By the water"
+        - "Next to the railway"
+        - "On the high ground"
         - "On the edge, for the view"
-        - "In the middle"
         - "Next to someone"
       default: 0
     validations:

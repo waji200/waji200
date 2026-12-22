@@ -1,7 +1,7 @@
 <!-- island:start -->
-<a href="https://github.com/waji200/waji200/issues/new?template=island.yml"><img src="island/island.svg" width="800" alt="A small island floating in the sky, with houses, trees and a waterfall. Visitors add the buildings."></a>
+<a href="https://waji200.github.io/readme-island/?waji200"><img src="island/island.svg" width="100%" alt="An island floating in the sky, with a mountain, a train, a lake with a waterfall, and houses that visitors have built."></a>
 
-<p align="center"><b><a href="https://github.com/waji200/waji200/issues/new?template=island.yml">Build something on the island</a></b><br>Nobody lives here yet. Be the first.</p>
+<p align="center"><b><a href="https://waji200.github.io/readme-island/?waji200">Walk around it in 3D</a></b> · <b><a href="https://github.com/waji200/waji200/issues/new?template=island.yml">Build something</a></b> · Send <a href="https://github.com/waji200/waji200/issues/new?title=island%3A%20fireworks&body=Press%20the%20green%20button%20and%20look%20at%20the%20island%20in%20a%20minute.">Fireworks</a>, <a href="https://github.com/waji200/waji200/issues/new?title=island%3A%20rainbow&body=Press%20the%20green%20button%20and%20look%20at%20the%20island%20in%20a%20minute.">Rainbow</a>, <a href="https://github.com/waji200/waji200/issues/new?title=island%3A%20rain&body=Press%20the%20green%20button%20and%20look%20at%20the%20island%20in%20a%20minute.">Rain</a>, <a href="https://github.com/waji200/waji200/issues/new?title=island%3A%20snow&body=Press%20the%20green%20button%20and%20look%20at%20the%20island%20in%20a%20minute.">Snow</a>, <a href="https://github.com/waji200/waji200/issues/new?title=island%3A%20balloons&body=Press%20the%20green%20button%20and%20look%20at%20the%20island%20in%20a%20minute.">Balloons</a><br>Nobody lives here yet. Be the first.</p>
 <!-- island:end -->
 
 ### Hi, I'm Wajahat. I finish apps that AI tools started, and I build 3D for the web.
