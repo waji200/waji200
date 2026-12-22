@@ -19,8 +19,8 @@
       "plot": "F1",
       "building": "observatory",
       "colour": "violet",
-      "name": "readme-island",
-      "url": "https://github.com/waji200/readme-island"
+      "name": "whosees",
+      "url": "https://github.com/waji200/whosees"
     },
     {
       "plot": "D2",
@@ -33,7 +33,15 @@
       "plot": "B2",
       "building": "windmill",
       "colour": "coral",
-      "name": "The mill"
+      "name": "finish-the-app",
+      "url": "https://github.com/waji200/finish-the-app"
+    },
+    {
+      "plot": "H4",
+      "building": "tent",
+      "colour": "marigold",
+      "name": "readme-island",
+      "url": "https://github.com/waji200/readme-island"
     }
   ],
   "neighbours": [],
